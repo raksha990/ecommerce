@@ -1,0 +1,6 @@
+{
+  "name": "E-Commerce App",
+  "description": "Full-stack modern E-Commerce web application with product catalog, cart, wishlist, coupon system, checkout simulator, orders management, user dashboard, admin dashboard, and AI shopping assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
